@@ -1,0 +1,351 @@
+user_input,retrieved_contexts,response,reference,faithfulness,context_recall,llm_context_precision_with_reference
+What is the punishment for murder under Bharatiya Nyaya Sanhita?,"['101. Except in the cases hereinafter excepted, culpable homicide is murder,––\n(a) if the act by which the death is caused is done with the intention of causing\ndeath; or\n(b) if the act by which the death is caused is done with the intention of causing\nsuch bodily injury as the offender knows to be likely to cause the death of the person\nto whom the harm is caused; or\n(c) if the act by which the death is caused is done with the intention of causing\nbodily injury to any person and the bodily injury intended to be inflicted is sufficient\nin the ordinary course of nature to cause death; or\n(d) if the person committing the act by which the death is caused, knows that it\nis so imminently dangerous that it must, in all probability, cause death, or such bodily\ninjury as is likely to cause death, and commits such act without any excuse for incurring\nthe risk of causing death or such injury as aforesaid.\nIllustrations.\n(a) A shoots Z with the intention of killing him. Z dies in consequence. A commits\nmurder.\n(b) A, knowing that Z is labouring under such a disease that a blow is likely to cause\nhis death, strikes him with the intention of causing bodily injury. Z dies in consequence of\nthe blow. A is guilty of murder, although the blow might not have been sufficient in the\nordinary course of nature to cause the death of a person in a sound state of health. But if A,\nnot knowing that Z is labouring under any disease, gives him such a blow as would not in the\nordinary course of nature kill a person in a sound state of health, here A, although he may\nintend to cause bodily injury, is not guilty of murder, if he did not intend to cause death, or\nsuch bodily injury as in the ordinary course of nature would cause death.\n(c)A intentionally gives Z a sword-cut or club-wound sufficient to cause the death of\na man in the ordinary course of nature. Z dies in consequence. Here A is guilty of murder,\nalthough he may not have intended to cause Z’s death.\n(d) A without any excuse fires a loaded cannon into a crowd of persons and kills one\nof them.Ais guilty of murder, although he may not have had a premeditated design to kill any\nparticular individual.\nException 1.—Culpable homicide is not murder if the offender, whilst deprived of the\npower of self-control by grave and sudden provocation, causes the death of the person who\ngave the provocation or causes the death of any other person by mistake or accident:\nProvided that the provocation is not,––\n(a) sought or voluntarily provoked by the offender as an excuse for killing or\ndoing harm to any person;\n(b) given by anything done in obedience to the law, or by a public servant in the\nlawful exercise of the powers of such public servant;\n(c) given by anything done in the lawful exercise of the right of private defence.\nExplanation.—Whether the provocation was grave and sudden enough to prevent\nthe offence from amounting to murder is a question of fact.\nSec. 1]\nTHE GAZETTE OF INDIA EXTRAORDINARY\n33\n____________________________________________________________\n_____________________________________________________________\n____________________________________________________________\n___________________________________________________________\n________________________________________________________\n_____________________________________________________________\nIllustrations.\n(a) A, under the influence of passion excited by a provocation given by Z, intentionally\nkillsY, Z’s child. This is murder, in as much as the provocation was not given by the child, and\nthe death of the child was not caused by accident or misfortune in doing an act caused by the\nprovocation.\n(b)Y gives grave and sudden provocation to A.A, on this provocation, fires a pistol at\nY, neither intending nor knowing himself to be likely to kill Z, who is near him, but out of sight.\nAkills Z. HereAhas not committed murder, but merely culpable homicide.\n(c)A is lawfully arrested by Z, a bailiff. Ais excited to sudden and violent passion by\nthe arrest, and kills Z. This is murder, in as much as the provocation was given by a thing\ndone by a public servant in the exercise of his powers.\n(d) A appears as a witness before Z, a Magistrate. Z says that he does not believe a\nword of A’s deposition, and that A has perjured himself. A is moved to sudden passion by\nthese words, and kills Z. This is murder.\n(e) A attempts to pull Z’s nose. Z, in the exercise of the right of private defence, lays\nhold of A to prevent him from doing so. A is moved to sudden and violent passion in\nconsequence, and kills Z. This is murder, in as much as the provocation was giving by a thing\ndone in the exercise of the right of private defence.\n(f) Z strikes B. B is by this provocation excited to violent rage.A, a bystander, intending\nto take advantage of B’s rage, and to cause him to kill Z, puts a knife into B’s hand for that\npurpose. B kills Z with the knife. Here B may have committed only culpable homicide, butA\nis guilty of murder.\nException 2.—Culpable homicide is not murder if the offender in the exercise in good\nfaith of the right of private defence of person or property, exceeds the power given to him by\nlaw and causes the death of the person against whom he is exercising such right of defence\nwithout premeditation, and without any intention of doing more harm than is necessary for\nthe purpose of such defence.\nIllustration.\nZ attempts to horsewhip A, not in such a manner as to cause grievous hurt to A. A\ndraws out a pistol. Z persists in the assault. A believing in good faith that he can by no other\nmeans prevent himself from being horsewhipped, shoots Z dead. A has not committed\nmurder, but only culpable homicide.\nException 3.—Culpable homicide is not murder if the offender, being a public servant\nor aiding a public servant acting for the advancement of public justice, exceeds the powers\ngiven to him by law, and causes death by doing an act which he, in good faith, believes to be\nlawful and necessary for the due discharge of his duty as such public servant and without\nill-will towards the person whose death is caused.\nException 4.—Culpable homicide is not murder if it is committed without premeditation\nin a sudden fight in the heat of passion upon a sudden quarrel and without the offender’s\nhaving taken undue advantage or acted in a cruel or unusual manner.\nExplanation.—It is immaterial in such cases which party offers the provocation or\ncommits the first assault.\nException 5.—Culpable homicide is not murder when the person whose death is caused,\nbeing above the age of eighteen years, suffers death or takes the risk of death with his own\nconsent.\nIllustration.\nA, by instigation, voluntarily causes Z, a child to commit suicide. Here, on account of\nZ’s youth, he was incapable of giving consent to his own death; A has therefore abetted\nmurder.\n34\nTHE GAZETTE OF INDIA EXTRAORDINARY\n[Part II—\n____________________________________________________________\n_____________________________________________________________\n____________________________________________________________\n___________________________________________________________\n________________________________________________________\n_____________________________________________________________', '103. (1) Whoever commits murder shall be punished with death or imprisonment for\nlife, and shall also be liable to fine.\n(2) When a group of five or more persons acting in concert commits murder on the\nground of race, caste or community, sex, place of birth, language, personal belief or any\nother similar ground each member of such group shall be punished with death or with\nimprisonment for life, and shall also be liable to fine.', '104.Whoever, being under sentence of imprisonment for life, commits murder, shall be\npunished with death or with imprisonment for life, which shall mean the remainder of that\nperson’s natural life.']","### 📢 Plain‑Language Summary  
+If someone kills another person with intent or with a reckless act that is likely to cause death, that act is called **murder** under the Bharatiya Nyaya Sanhita (BNS).  
+- **Punishment:** The law says the offender can be given **death** or **life imprisonment** (i.e., imprisonment for the rest of his natural life). A fine may also be imposed.  
+- **Special case:** If a group of **five or more people** commits murder because of race, caste, sex, place of birth, language, or personal belief, each member faces the same death or life‑imprisonment penalty.  
+- **If already in prison for life:** Any subsequent murder by that person is punished with death or life imprisonment for the remainder of his life (Section 104).  
+
+The offence is **cognizable** (police can arrest without a warrant), **non‑bailable** (no bail unless the court decides), **non‑compoundable** (cannot be settled privately), and is tried in a **Court of Session**.
+
+---
+
+### ⚖️ Applicable Legal Provisions & Analysis  
+
+| Section | Key Provision | What it Means |
+|---------|---------------|---------------|
+| **BNS‑101** | Defines murder as culpable homicide that meets any of the four criteria (intent to kill, intent to cause likely death, intent to cause injury that would normally kill, or reckless act likely to kill). | Establishes the legal definition of murder. |
+| **BNS‑103(1)** | “Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine.” | Sets the base punishment for any murder. |
+| **BNS‑103(2)** | Adds that a group of five or more persons acting on grounds of race, caste, sex, place of birth, language, or personal belief will each be punished with death or life imprisonment and a fine. | Addresses mob‑lynching or hate‑crime murders. |
+| **BNS‑104** | “Whoever, being under sentence of imprisonment for life, commits murder, shall be punished with death or with imprisonment for life, which shall mean the remainder of that person’s natural life.” | Extends the punishment to those already serving life sentences. |
+
+**Analysis**  
+- The definition in BNS‑101 is broader than the old IPC Section 302 because it includes both intentional and reckless acts that are likely to cause death.  
+- The punishment in BNS‑103 is the same as the old IPC Section 302 (death or life imprisonment), but the law now explicitly separates the “mob‑lynching” scenario (Section 103(2)).  
+- Section 104 ensures that a person who is already serving a life sentence cannot escape harsher punishment if they commit another murder.
+
+---
+
+### 🚔 Offence Classification & Penalties  
+
+| Feature | Detail |
+|---------|--------|
+| **Offence** | Murder (BNS‑103) |
+| **Cognizable** | Yes – police can arrest without a warrant. |
+| **Bailable** | No – bail is not automatically granted. |
+| **Compoundable** | No – cannot be settled privately. |
+| **Triable By** | Court of Session (or higher courts if the case is transferred). |
+| **Base Penalty** | Death **or** imprisonment for life **plus** a fine. |
+| **Special Group Penalty** | If 5+ persons act on grounds of race, caste, sex, place of birth, language, or personal belief, each member gets the same death or life‑imprisonment penalty (BNS‑103(2)). |
+| **If already in life sentence** | Death or life imprisonment for the remainder of natural life (BNS‑104). |
+
+---
+
+### 📝 Recommended Legal Actions  
+
+#### 1. **If you are the victim or a witness**  
+1. **File an FIR** at the nearest police station immediately.  
+   - The offence is cognizable; the police must register the complaint.  
+2. **Collect evidence**: photographs, videos, medical reports, eyewitness statements.  
+3. **Seek medical help** if injured; keep all medical records.  
+4. **Contact a lawyer** experienced in criminal law to guide you through the process and to ensure your rights are protected.  
+
+#### 2. **If you are accused**  
+1. **Do not discuss the case** with anyone except your lawyer.  
+2. **Hire a competent criminal lawyer** who can advise on bail (though bail is not automatic) and on the best strategy for your defense.  
+3. **Gather evidence** that may prove lack of intent, self‑defence, or other mitigating circumstances.  
+4. **Prepare for trial**: your lawyer will file necessary documents, challenge evidence, and present your case in the Court of Session.  
+
+#### 3. **General Tips**  
+- **Know your rights**: You have the right to legal representation, to be informed of the charges, and to a fair trial.  
+- **Avoid self‑justice**: Taking matters into your own hands can lead to criminal liability.  
+- **Stay informed**: Keep copies of all court documents and stay in regular contact with your lawyer.  
+
+---
+
+**Bottom line:** Under the Bharatiya Nyaya Sanhita, murder is a very serious offence punishable by death or life imprisonment, with a fine. The law also specifically addresses group‑based murders and ensures that those already serving life sentences face the same severe punishment if they commit another murder. If you are involved in any way, seek professional legal help immediately.","death
+imprisonment for life
+fine",0.425531914893617,1.0,0.49999999995
+Define criminal conspiracy under BNS.,"['148. Whoever within or without and beyond India conspires to commit any of the\noffences punishable by section 147, or conspires to overawe, by means of criminal force or\nthe show of criminal force, the Central Government or any State Government, shall be punished\nwith imprisonment for life, or with imprisonment of either description which may extend to\nten years, and shall also be liable to fine.\nExplanation.—To constitute a conspiracy under this section, it is not necessary that\nany act or illegal omission shall take place in pursuance thereof.', '61. (1) When two or more persons agree with the common object to do, or cause to be\ndone––\n(a) an illegal act; or\n(b) an act which is not illegal by illegal means, such an agreement is designated\na criminal conspiracy:\nProvided that no agreement except an agreement to commit an offence shall amount to\na criminal conspiracy unless some act besides the agreement is done by one or more parties\nto such agreement in pursuance thereof.\nExplanation.—It is immaterial whether the illegal act is the ultimate object of such\nagreement, or is merely incidental to that object.\n(2) Whoever is a party to a criminal conspiracy,––\n(a) to commit an offence punishable with death, imprisonment for life or rigorous\nimprisonment for a term of two years or upwards, shall, where no express provision is\nmade in this Sanhita for the punishment of such a conspiracy, be punished in the same\nmanner as if he had abetted such offence;\n(b) other than a criminal conspiracy to commit an offence punishable as aforesaid\nshall be punished with imprisonment of either description for a term not exceeding six\nmonths, or with fine or with both.\nOf attempt', '217. (1) No Court shall take cognizance of—\n(a) any offence punishable under Chapter VII or under section 196, section 299\nor sub-section (1) of section 353 of the Bharatiya Nyaya Sanhita, 2023; or\n(b) a criminal conspiracy to commit such offence; or\n(c) any such abetment, as is described in section 47 of the Bharatiya Nyaya\nSanhita, 2023,\nexcept with the previous sanction of the Central Government or of the State Government.\n(2) No Court shall take cognizance of—\n(a) any offence punishable under section 197 or sub-section (2) or\nsub-section (3) of section 353 of the Bharatiya Nyaya Sanhita, 2023; or\n(b) a criminal conspiracy to commit such offence,\nexcept with the previous sanction of the Central Government or of the State Government or\nof the District Magistrate.\n(3) No Court shall take cognizance of the offence of any criminal conspiracy punishable\nunder sub-section (2) of section 61 of the Bharatiya Nyaya Sanhita, 2023, other than a\ncriminal conspiracy to commit an offence punishable with death, imprisonment for life or\nrigorous imprisonment for a term of two years or upwards, unless the State Government or\nthe District Magistrate has consented in writing to the initiation of the proceedings:\nProvided that where the criminal conspiracy is one to which the provisions of\nsection 215 apply, no such consent shall be necessary.\n(4) The Central Government or the State Government may, before according sanction\nunder sub-section (1) or sub-section (2) and the District Magistrate may, before according\nsanction under sub-section (2) and the State Government or the District Magistrate may,\nbefore giving consent under sub-section (3), order a preliminary investigation by a police\nofficer not being below the rank of Inspector, in which case such police officer shall have\nthe powers referred to in sub-section (3) of section 174.']","### 📢 Plain‑Language Summary  
+A **criminal conspiracy** under the Bharatiya Nyaya Sanhita (BNS) is essentially an agreement between two or more people to do something illegal or to use illegal means to do something that is not normally illegal.  
+Key points:
+
+| What it means | How it works |
+|---------------|--------------|
+| **Agreement** | Two or more people *agree* on a plan. |
+| **Illegal act or illegal means** | The act itself may be illegal, or it may be a normal act performed by *illegally* planned methods. |
+| **More than just talk** | Merely discussing an idea is **not** enough; at least one person must take a step that helps carry out the plan. |
+| **Scope** | The illegal act can be the main goal or just a side‑effect of the plan. |
+| **Different penalties** | If the conspiracy involves a serious offence (e.g., one punishable by death or life imprisonment), the conspirators face the same heavy punishment as if they had actually committed that offence. For less serious conspiracies, the penalty is up to six months’ imprisonment or a fine. |
+| **Special rules** | Some conspiracies, especially those aimed at harming the state or involving certain high‑severity crimes, need permission from a government authority before a court can investigate or prosecute. |
+
+---
+
+### ⚖️ Applicable Legal Provisions & Analysis  
+
+#### 1. Section 61 – “Criminal conspiracy”  
+- **(1)** Defines a conspiracy as an agreement by two or more persons “to do, or cause to be done–– (a) an illegal act; or (b) an act which is not illegal by illegal means.”  
+- **(2)** States that the agreement alone does not create a conspiracy; at least one participant must take an act in pursuance of the agreement.  
+- **(3)** Explains that it does not matter whether the illegal act is the final goal or merely a side‑effect of the plan.  
+
+#### 2. Section 148 – “Conspiracy to commit offences punishable by section 147”  
+- Expands the concept to include conspiracies *to* commit crimes that fall under section 147 (public mischief, etc.).  
+- Penalties: **life imprisonment** or **up to ten years**, plus a fine.  
+- Notably, “it is not necessary that any act or omission take place” – meaning a conspiracy can be punished even if nothing beyond the agreement occurs.  
+
+#### 3. Section 217 – “Prosecution for offences against State and criminal conspiracy to commit such offence”  
+- Limits when courts may take cognizance of conspiracies.  
+- For many conspiracies, a **prior sanction** from the Central or State Government (or District Magistrate in some cases) is required before prosecution.  
+- Exceptions: conspiracies under section 215 do not need such consent.  
+
+---
+
+### 🚔 Offence Classification & Penalties  
+
+| Section | Classification | Penalty (if convicted) | Cognizable? | Bailable? | Triable Court |
+|---------|----------------|------------------------|-------------|----------|--------------|
+| **61(2)(a)** | Conspiracy to commit an offence punishable with death, life imprisonment or ≥2 yrs of rigorous imprisonment | Same as that offence (e.g., life imprisonment, death, etc.) | Yes | No | Any court |
+| **61(2)(b)** | Other conspiracies (not of the above severity) | Imprisonment up to 6 months, or fine, or both | Yes | Often no | Any court |
+| **148** | Conspiracy to commit offences under section 147 | Life imprisonment or up to 10 years, plus fine | Yes | No | High‑courts or district courts (as per local laws) |
+| **217** | Conspiracy requiring government sanction | Same as underlying offence if sanction provided | No (unless sanction) | – | Only after permission |
+
+*Note:* For any conspiracy that is also an *attempt* (see “attempt” provisions in the BNS), the punishment follows the provisions for the underlying offence.
+
+---
+
+### 📝 Recommended Legal Actions  
+
+1. **Identify the Specific Offence**  
+   - Pinpoint which criminal act the conspiracy is aimed at (e.g., theft, fraud, violence).  
+   - Check whether that act is covered by Section 147 or other serious offences.  
+
+2. **Document Evidence**  
+   - Save messages, emails, recordings, or any written plans that show an agreement.  
+   - Note any steps taken by participants that further the conspiracy (e.g., purchase of weapons, planning of a heist).
+
+3. **If You Are a Victim or Witness**  
+   - **File an FIR** at the nearest police station.  
+   - Provide a clear, written statement that the agreement exists and that at least one person has acted upon it.  
+
+4. **If You Are a Conspirator (for Self‑Protection)**  
+   - **Consult a qualified criminal lawyer** immediately.  
+   - If the conspiracy is under Section 217 (i.e., against the state or a high‑severity offence), understand that prosecution may require prior government sanction.  
+   - Your lawyer can seek *pre‑trial* or *pre‑custody* release and negotiate a bail if the offence is not of death‑penalty level.
+
+5. **Seek a Preliminary Investigation**  
+   - If the conspiracy falls under Section 217’s special provisions, the State or Central Government can order a preliminary investigation by an Inspector‑rank officer.  
+   - This step can clarify whether a case will proceed and what evidence the police will gather.
+
+6. **Prepare for Court**  
+   - Gather all correspondence, witness statements, and any physical evidence.  
+   - Your lawyer will cross‑check that the conspiracy is not just a hypothetical plan; any actual act beyond the agreement is needed to establish criminal conspiracy under Section 61.
+
+7. **Stay Informed About Penalties**  
+   - For serious conspiracies (Section 61(2)(a)), the penalty can be *life imprisonment or death* if the underlying offence carries that.  
+   - For lesser conspiracies, you could face *up to six months imprisonment* or a fine.
+
+---
+
+**Bottom line:**  
+A criminal conspiracy in India’s BNS framework is *more than a mere chat*; it is an agreed plan to commit an illegal act (or use illegal means) accompanied by at least one concrete step toward that plan. The severity of the punishment depends on the underlying offence and whether a government sanction is required for prosecution. If you’re dealing with a potential conspiracy, act quickly—document everything and consult a criminal lawyer to navigate the statutory nuances and protect your rights.","agreement
+illegal act
+act which is not illegal by illegal means",0.6527777777777778,1.0,0.49999999995
+What is the punishment for abetment of an offence under BNS?,"['49. Whoever abets any offence shall, if the act abetted is committed in consequence of\nthe abetment, and no express provision is made by this Sanhita for the punishment of such\nabetment, be punished with the punishment provided for the offence.\nExplanation.—An act or offence is said to be committed in consequence of abetment,\nwhen it is committed in consequence of the instigation, or in pursuance of the conspiracy, or\nwith the aid which constitutes the abetment.\nIllustrations.\n(a) Ainstigates B to give false evidence. B, in consequence of the instigation, commits\nthat offence. A is guilty of abetting that offence, and is liable to the same punishment as B.\n(b) A and B conspire to poison Z. A, in pursuance of the conspiracy, procures the\npoison and delivers it to B in order that he may administer it to Z. B, in pursuance of the\nconspiracy, administers the poison to Z in A’s absence and thereby causes Z’s death. Here\nB is guilty of murder. A is guilty of abetting that offence by conspiracy, and is liable to the\npunishment for murder.', '46. A person abets an offence, who abets either the commission of an offence, or the\ncommission of an act which would be an offence, if committed by a person capable by law of\ncommitting an offence with the same intention or knowledge as that of the abettor.\nExplanation 1.—The abetment of the illegal omission of an act may amount to an\noffence although the abettor may not himself be bound to do that act.\nExplanation 2.—To constitute the offence of abetment it is not necessary that the act\nabetted should be committed, or that the effect requisite to constitute the offence should be\ncaused.\nIllustrations.\n(a) A instigates B to murder C. B refuses to do so. A is guilty of abetting B to commit\nmurder.\n(b) A instigates B to murder D. B in pursuance of the instigation stabs D. D recovers\nfrom the wound.Ais guilty of instigating B to commit murder.\nExplanation 3.—It is not necessary that the person abetted should be capable by law\nof committing an offence, or that he should have the same guilty intention or knowledge as\nthat of the abettor, or any guilty intention or knowledge.\n18\nTHE GAZETTE OF INDIA EXTRAORDINARY\n[Part II—\n____________________________________________________________\n_____________________________________________________________\n____________________________________________________________\n___________________________________________________________\n________________________________________________________\n_____________________________________________________________\nIllustrations.\n(a) A, with a guilty intention, abets a child or a person of unsound mind to commit an\nact which would be an offence, if committed by a person capable by law of committing an\noffence, and having the same intention asA. HereA, whether the act be committed or not, is\nguilty of abetting an offence.\n(b) A, with the intention of murdering Z, instigates B, a child under seven years of age,\nto do an act which causes Z’s death. B, in consequence of the abetment, does the act in the\nabsence of A and thereby causes Z’s death. Here, though B was not capable by law of\ncommitting an offence, Ais liable to be punished in the same manner as if B had been capable\nby law of committing an offence, and had committed murder, and he is therefore subject to\nthe punishment of death.\n(c)Ainstigates B to set fire to a dwelling-house. B, in consequence of his unsoundness\nof mind, being incapable of knowing the nature of the act, or that he is doing what is wrong\nor contrary to law, sets fire to the house in consequence ofA’s instigation. B has committed\nno offence, but A is guilty of abetting the offence of setting fire to a dwelling-house, and is\nliable to the punishment provided for that offence.\n(d) A, intending to cause a theft to be committed, instigates B to take property belonging\nto Z out of Z’s possession. Ainduces B to believe that the property belongs to A. B takes the\nproperty out of Z’s possession, in good faith, believing it to beA’s property. B, acting under\nthis misconception, does not take dishonestly, and therefore does not commit theft. But A is\nguilty of abetting theft, and is liable to the same punishment as if B had committed theft.\nExplanation 4.—The abetment of an offence being an offence, the abetment of such\nan abetment is also an offence.\nIllustration.\nA instigates B to instigate C to murder Z. B accordingly instigates C to murder Z, and\nC commits that offence in consequence of B’s instigation. B is liable to be punished for his\noffence with the punishment for murder; and, as A instigated B to commit the offence, A is\nalso liable to the same punishment.\nExplanation 5.—It is not necessary to the commission of the offence of abetment by\nconspiracy that the abettor should concert the offence with the person who commits it. It is\nsufficient if he engages in the conspiracy in pursuance of which the offence is committed.\nIllustration.\nAconcerts with B a plan for poisoning Z. It is agreed thatAshall administer the poison.\nB then explains the plan to C mentioning that a third person is to administer the poison, but\nwithout mentioningA’s name. C agrees to procure the poison, and procures and delivers it to\nB for the purpose of its being used in the manner explained.Aadministers the poison; Z dies\nin consequence. Here, though A and C have not conspired together, yet C has been engaged\nin the conspiracy in pursuance of which Z has been murdered. C has therefore committed the\noffence defined in this section and is liable to the punishment for murder.', '55. Whoever abets the commission of an offence punishable with death or\nimprisonment for life, shall, if that offence be not committed in consequence of the abetment,\nand no express provision is made under this Sanhita for the punishment of such abetment, be\npunished with imprisonment of either description for a term which may extend to seven\nyears, and shall also be liable to fine; and if any act for which the abettor is liable in consequence\nof the abetment, and which causes hurt to any person, is done, the abettor shall be liable to\nimprisonment of either description for a term which may extend to fourteen years, and shall\nalso be liable to fine.\nIllustration.\nA instigates B to murder Z. The offence is not committed. If B had murdered Z, he\nwould have been subject to the punishment of death or imprisonment for life.Therefore, Ais\nliable to imprisonment for a term which may extend to seven years and also to a fine; and if\nany hurt be done to Z in consequence of the abetment, he will be liable to imprisonment for\na term which may extend to fourteen years, and to fine.']","### 📢 Plain‑Language Summary  
+If you help someone commit a crime (by encouraging, planning, or giving them tools), you can be punished just like the person who actually did the crime.  
+- **If the crime is actually carried out** and the law does not say anything special about punishing the helper, you get the same punishment that the main offender would get.  
+- **If the crime is a very serious one (death or life‑imprisonment)** and it is *not* actually carried out, you can still be punished for up to **7 years in prison** (or 14 years if you caused hurt).  
+- The helper’s offence is treated as a separate crime, so it can be investigated, tried, and punished on its own.
+
+---
+
+### ⚖️ Applicable Legal Provisions & Analysis  
+
+| Section | What it says | How it applies to your question |
+|---------|--------------|---------------------------------|
+| **BNS‑46 (Abettor)** | Defines who is an abettor and explains that the act of abetting is an offence even if the main crime is not committed. | Establishes that *abetment* itself is a criminal offence. |
+| **BNS‑49 (Punishment of abetment if act abetted is committed in consequence and no express provision is made for its punishment)** | If the crime you helped with is actually committed, and the law does not give a separate punishment for abetment, you are punished *exactly as the main offender would be*. | This is the core rule for “abetment when the offence is committed.” |
+| **BNS‑55 (Abetment of offence punishable with death or imprisonment for life)** | If you help with a crime that would normally carry death or life‑imprisonment, but the crime is *not* actually committed, you can still be punished for up to 7 years (or 14 years if hurt is caused). | Covers the special case where the main offence is very serious but remains uncommitted. |
+
+**Key Points from the Sections**
+
+1. **BNS‑46** – *Abetment* is an offence in itself. You do not need the main crime to be carried out for the offence of abetment to exist.  
+2. **BNS‑49** – *Punishment is the same as the main offence* if the main offence is actually committed and no separate punishment is prescribed.  
+3. **BNS‑55** – *Special punishment for uncommitted serious offences* – up to 7 years (or 14 years if hurt) plus a fine.
+
+---
+
+### 🚔 Offence Classification & Penalties  
+
+| Offence | Classification | Cognizable? | Bail? | Triable Court | Punishment (if main offence committed) | Punishment (if main offence not committed but serious) |
+|---------|----------------|-------------|-------|---------------|----------------------------------------|--------------------------------------------------------|
+| **Abetment (BNS‑46)** | Offence | Yes (cognizable) | Generally non‑bailable, but can be granted at the court’s discretion | Sessions Court (or higher if the main offence is serious) | Same as the main offence (per BNS‑49) | – |
+| **Abetment of death/life‑imprisonment offence (BNS‑55)** | Offence | Yes | Non‑bailable | Sessions Court | – | Up to 7 years imprisonment + fine (or 14 years + fine if hurt) |
+
+**Examples**
+
+- *If you helped plan a robbery that actually happened*: you get the same punishment as the robber (e.g., 3 years imprisonment if the robbery is punishable by 3 years).  
+- *If you encouraged a friend to kill someone but the murder never happened*: you can still be jailed for up to 7 years (or 14 years if you caused hurt).  
+
+---
+
+### 📝 Recommended Legal Actions  
+
+#### 1. If you are **accused of abetment**  
+| Step | What to Do | Why |
+|------|------------|-----|
+| **Seek legal counsel immediately** | Find a criminal lawyer experienced in BNS cases. | A lawyer can advise on your rights, possible defenses, and negotiate bail. |
+| **Do not discuss the case with anyone else** | Avoid giving statements that could be used against you. | Statements can be used as evidence. |
+| **Prepare a written statement** | Note your version of events, dates, and any evidence (texts, emails, witnesses). | Helps your lawyer build a defense. |
+| **If arrested, request bail** | File a bail application in the Sessions Court. | Bail is usually denied for abetment of serious crimes, but a lawyer can argue for it. |
+| **Attend all court hearings** | Show up on time, dress appropriately, and follow the judge’s instructions. | Missing a hearing can lead to a default judgment. |
+| **If convicted, consider appeal** | File an appeal in the High Court within 30 days of conviction. | Appeals can overturn convictions or reduce sentences. |
+
+#### 2. If you are a **victim or witness**  
+| Step | What to Do | Why |
+|------|------------|-----|
+| **File an FIR at the nearest police station** | Provide a clear, written statement of what you witnessed or suffered. | FIR is the first step in the criminal process. |
+| **Collect evidence** | Keep copies of messages, photos, or any documents that show the abetment. | Evidence strengthens your case. |
+| **Get a medical report if hurt** | If you were hurt, a medical report documents the injury and can be used in court. | Needed for the “hurt” clause in BNS‑55. |
+| **Consult a lawyer** | Get advice on your rights and how to protect yourself from retaliation. | A lawyer can help you navigate the legal system. |
+
+#### 3. If you are **involved in a dispute over alleged abetment**  
+| Step | What to Do | Why |
+|------|------------|-----|
+| **Document all interactions** | Keep records of conversations, messages, or meetings that could show intent. | Documentation can prove or disprove intent. |
+| **Avoid retaliation** | Do not threaten or harm the alleged abettor. | Retaliation can lead to criminal charges. |
+| **Seek mediation if possible** | Some disputes can be resolved outside court. | Saves time and money. |
+
+---
+
+### Final Note  
+The punishment for abetment under the Bharatiya Nyaya Sanhita (BNS) is **directly tied to the offence you helped commit**. If the offence is carried out, you face the same penalty as the main offender (BNS‑49). If the offence is a very serious one (death or life‑imprisonment) but remains uncommitted, you can still be jailed for up to 7 years (or 14 years if hurt) plus a fine (BNS‑55).  
+
+**If you are unsure about your situation or feel the law is being misapplied, consult a qualified criminal lawyer promptly.**",punishment provided for offence abetted,0.39344262295081966,1.0,0.99999999995
+What constitutes the right of private defence of the body under BNS?,"['40. The right of private defence of the body commences as soon as a reasonable\napprehension of danger to the body arises from an attempt or threat to commit the offence\nthough the offence may not have been committed; and it continues as long as such\napprehension of danger to the body continues.', '35. Every person has a right, subject to the restrictions contained in section 37, to\ndefend—\n(a) his own body, and the body of any other person, against any offence affecting\nthe human body;\n(b) the property, whether movable or immovable, of himself or of any other\nSec. 1]\nTHE GAZETTE OF INDIA EXTRAORDINARY\n15\n____________________________________________________________\n_____________________________________________________________\n____________________________________________________________\n___________________________________________________________\n________________________________________________________\n_____________________________________________________________\nperson, against any act which is an offence falling under the definition of theft, robbery,\nmischief or criminal trespass, or which is an attempt to commit theft, robbery, mischief\nor criminal trespass.', '39. If the offence be not of any of the descriptions specified in section 38, the right of\nprivate defence of the body does not extend to the voluntary causing of death to the\nassailant, but does extend, under the restrictions specified in section 37, to the voluntary\ncausing to the assailant of any harm other than death.']","### 📢 Plain‑Language Summary  
+Under the Bharatiya Nyaya Sanhita (BNS), every person has a *legal right* to protect his or her own body (and the bodies of others) from harm.  
+* **When it kicks in** – The right starts **immediately** whenever a person has a *reasonable* fear that someone is about to hurt them or has already tried to do so. It keeps working as long as that fear stays.  
+* **What it allows** – A person may use *reasonable force* to stop the danger. If the attack is not of a type that normally would allow you to kill the attacker (see §39), you are allowed to inflict any injury that is not a death.  
+* **Limitations** – The right is not absolute. The law imposes restrictions (Section 37) and does not let a person kill the assailant unless the attack is a very serious one (see §38, not quoted here).  
+
+---
+
+### ⚖️ Applicable Legal Provisions & Analysis  
+
+| Section | What it says | How it applies to “right of private defence of body” |
+|---------|--------------|------------------------------------------------------|
+| **BNS‑35** | Gives every person a right to defend: <br> a) their own body or the body of any other person against any offence affecting the human body; <br> b) property against theft/robbery/mischief/trespass. | This is the *core* statement that establishes the right to self‑defence for the body. |
+| **BNS‑40** | Defines when the right *commences* and *continues*: it starts as soon as a reasonable apprehension of danger arises from an attempt or threat to commit an offence, even if the offence has not yet been carried out; it ends only when that apprehension ceases. | This tells you when you can lawfully use force and when the defence stops being justified. |
+| **BNS‑39** | If the offence is **not** among those described in §38, you may not *voluntarily* cause death to the assailant, but you may cause any other harm (under the restrictions of §37). | This limits the intensity of the force you can use; it stops you from killing unless the offence is of a particularly serious category. |
+
+**Key Take‑aways**
+
+1. **Reasonable apprehension** – Your fear must be *reasonable* and based on a real or imminent threat.  
+2. **Scope of defence** – It covers *your own body* and *the body of anyone else* (e.g., a child, a neighbour).  
+3. **Continuance** – The right does not end simply because the attacker has not yet acted; it stays in effect until the threat dissipates.  
+4. **No death (unless special circumstances)** – For ordinary attacks, you may not kill the attacker; you may only inflict other harm, subject to §37’s restrictions.  
+5. **Property defence is separate** – The same right also lets you protect movable or immovable property from theft, robbery, mischief, or trespass (but that is covered under §35(b), not the body portion).
+
+---
+
+### 🚔 Offence Classification & Penalties  
+
+While the right of private defence protects you from criminal liability for using force, it does **not** alter the nature of the underlying offence (e.g., assault, robbery).  
+
+| Scenario | Potential Charge if Defence Not Justified | Penalties (generic under BNS) |
+|----------|------------------------------------------|--------------------------------|
+| Use of excessive force resulting in death when §39 limits it | Murder or culpable homicide | Penalties depend on severity; could be life imprisonment or death penalty |
+| Use of force to prevent a non‑violent threat (e.g., a thief) | No charge if defence is reasonable | None, if properly exercised |
+
+Because the exact penalties for specific offences are defined elsewhere in the BNS, and because §37 (restrictions) and §38 (special categories) are not quoted, we can’t list precise punishments here. However, if your defensive act is *reasonable* and within the limits of §§35–39, you should not face criminal liability.
+
+---
+
+### 📝 Recommended Legal Actions  
+
+1. **Stop the threat and move to a safe place** – The first step is to remove yourself from danger if possible.  
+2. **Use only reasonable force** – If you must fight, keep the force proportionate to the threat and stop once the danger ends.  
+3. **Document the incident** – Take photos, note the assailant’s description, and record what happened (time, location, weapons used).  
+4. **Seek medical help** – If you or others are injured, go to a hospital or contact a medical officer immediately.  
+5. **File a complaint** –  
+   - **At a police station**: Report the incident and mention that you acted in self‑defence.  
+   - **FIR**: The police should register an FIR under the relevant sections of the BNS (e.g., for assault or robbery).  
+6. **Keep a written statement** – Provide a clear, factual account of why you felt threatened and how you reacted.  
+7. **Consult a lawyer** – Even if you think your defence was justified, a lawyer can help you ensure that your rights are protected and that you comply with all procedural requirements.
+
+---
+
+**Bottom line:**  
+Under BNS, a person may lawfully defend their body (or that of someone else) whenever there is a *reasonable* fear of imminent harm. This right begins with the threat itself and ends when the threat is gone. You are permitted to use force that is *reasonable* and, unless the offence is of a very serious type (see §38), you may not kill the attacker but can inflict other harm. Following the steps above will help you stay within the law and protect yourself.","defence of body
+causing death in defence against grievous hurt or rape",0.673469387755102,0.5,0.0
+What does Section 111 of BNS penalize?,"['111. (1) Any continuing unlawful activity including kidnapping, robbery, vehicle\ntheft, extortion, land grabbing, contract killing, economic offence, cyber-crimes, trafficking\nof persons, drugs, weapons or illicit goods or services, human trafficking for prostitution or\nransom, by any person or a group of persons acting in concert, singly or jointly, either as a\nmember of an organised crime syndicate or on behalf of such syndicate, by use of violence,\nthreat of violence, intimidation, coercion, or by any other unlawful means to obtain direct or\nindirect material benefit including a financial benefit, shall constitute organised crime.\nExplanation.—For the purposes of this sub-section,––\n(i) “organised crime syndicate” means a group of two or more persons who,\nacting either singly or jointly, as a syndicate or gang indulge in any continuing\nunlawful activity;\n(ii) “continuing unlawful activity” means an activity prohibited by law which is\na cognizable offence punishable with imprisonment of three years or more, undertaken\nby any person, either singly or jointly, as a member of an organised crime syndicate or\n36\nTHE GAZETTE OF INDIA EXTRAORDINARY\n[Part II—\n____________________________________________________________\n_____________________________________________________________\n____________________________________________________________\n___________________________________________________________\n________________________________________________________\n_____________________________________________________________\non behalf of such syndicate in respect of which more than one charge-sheets have\nbeen filed before a competent Court within the preceding period of ten years and that\nCourt has taken cognizance of such offence, and includes economic offence;\n(iii) “economic offence” includes criminal breach of trust, forgery, counterfeiting\nof currency-notes, bank-notes and Government stamps, hawala transaction,\nmass-marketing fraud or running any scheme to defraud several persons or doing any\nact in any manner with a view to defraud any bank or financial institution or any other\ninstitution or organisation for obtaining monetary benefits in any form.\n(2) Whoever commits organised crime shall,—\n(a) if such offence has resulted in the death of any person, be punished with\ndeath or imprisonment for life, and shall also be liable to fine which shall not be less\nthan ten lakh rupees;\n(b) in any other case, be punished with imprisonment for a term which shall not\nbe less than five years but which may extend to imprisonment for life, and shall also\nbe liable to fine which shall not be less than five lakh rupees.\n(3) Whoever abets, attempts, conspires or knowingly facilitates the commission of an\norganised crime, or otherwise engages in any act preparatory to an organised crime, shall be\npunished with imprisonment for a term which shall not be less than five years but which\nmay extend to imprisonment for life, and shall also be liable to fine which shall not be less\nthan five lakh rupees.\n(4) Any person who is a member of an organised crime syndicate shall be punished\nwith imprisonment for a term which shall not be less than five years but which may extend\nto imprisonment for life, and shall also be liable to fine which shall not be less than five lakh\nrupees.\n(5) Whoever, intentionally, harbours or conceals any person who has committed the\noffence of an organised crime shall be punished with imprisonment for a term which shall\nnot be less than three years but which may extend to imprisonment for life, and shall also be\nliable to fine which shall not be less than five lakh rupees:\nProvided that this sub-section shall not apply to any case in which the harbour or\nconcealment is by the spouse of the offender.\n(6) Whoever possesses any property derived or obtained from the commission of an\norganised crime or proceeds of any organised crime or which has been acquired through\nthe organised crime, shall be punishable with imprisonment for a term which shall not be\nless than three years but which may extend to imprisonment for life and shall also be liable\nto fine which shall not be less than two lakh rupees.\n(7) If any person on behalf of a member of an organised crime syndicate is, or at any\ntime has been in possession of movable or immovable property which he cannot satisfactorily\naccount for, shall be punishable with imprisonment for a term which shall not be less than\nthree years but which may extend to imprisonment for ten years and shall also be liable to\nfine which shall not be less than one lakh rupees.']","### 📢 Plain‑Language Summary  
+Section 111 of the **Bharatiya Nyaya Sanhita (BNS)** defines what counts as *organised crime* and lays out the punishments for those who commit, help, or are part of such crimes.  
+- **Organised crime** means any continuing unlawful activity (like kidnapping, robbery, drug trafficking, cyber‑crime, etc.) carried out by a group of two or more people who act together, using violence, threats, or other unlawful means to gain a benefit.  
+- If a person **commits** an organised crime, the law can impose **life imprisonment** (or death if a person dies) and a **fine of at least ₹10 lakh**.  
+- If a person **helps, abets, or is a member** of an organised crime syndicate, the punishment is also **life imprisonment** (or a minimum of 5 years) and a **fine of at least ₹5 lakh**.  
+- Even hiding or protecting a criminal who committed an organised crime can lead to **life imprisonment** and a fine of at least ₹5 lakh.  
+- Possessing property that comes from organised crime can lead to **life imprisonment** (or a minimum of 3 years) and a fine of at least ₹2 lakh.  
+
+In short, the law treats organised crime very seriously, with severe penalties for both the main offenders and anyone who assists or is part of the syndicate.
+
+---
+
+### ⚖️ Applicable Legal Provisions & Analysis  
+**BNS – Section 111** (Organised Crime)  
+- **(1)** Defines *organised crime* and the activities that fall under it.  
+- **(2)** Punishes the actual commission of organised crime:  
+  - **Death** or **life imprisonment** if a death occurs, plus a fine ≥ ₹10 lakh.  
+  - Otherwise, **imprisonment ≥ 5 years** (up to life) and a fine ≥ ₹5 lakh.  
+- **(3)** Punishes those who **abet, attempt, conspire, or facilitate** an organised crime: **imprisonment ≥ 5 years** (up to life) and a fine ≥ ₹5 lakh.  
+- **(4)** Punishes any **member of an organised crime syndicate**: same as (3).  
+- **(5)** Punishes anyone who **harbours or conceals** a criminal who committed an organised crime: **imprisonment ≥ 3 years** (up to life) and a fine ≥ ₹5 lakh (spouse exception).  
+- **(6)** Punishes possession of property derived from organised crime: **imprisonment ≥ 3 years** (up to life) and a fine ≥ ₹2 lakh.  
+- **(7)** Punishes possession of unaccounted movable or immovable property by a member of a syndicate: **imprisonment ≥ 3 years** (up to 10 years) and a fine ≥ ₹1 lakh.  
+
+The section is **cognizable** (police can arrest without a warrant), **non‑bailable**, and **non‑compoundable** (cannot be settled outside court). It is triable by a **Court of Session**.
+
+---
+
+### 🚔 Offence Classification & Penalties  
+| Offence | Section | Penalty | Cognizable | Bailable | Compoundable | Triable By |
+|---------|---------|---------|------------|----------|--------------|------------|
+| **Commitment of organised crime** | BNS‑111(2) | Life imprisonment (or death if a death occurs) + fine ≥ ₹10 lakh | ✔ | ✖ | ✖ | Court of Session |
+| **Abetment / attempt / conspiracy / facilitation** | BNS‑111(3) | Life imprisonment (or ≥ 5 years) + fine ≥ ₹5 lakh | ✔ | ✖ | ✖ | Court of Session |
+| **Membership in a syndicate** | BNS‑111(4) | Life imprisonment (or ≥ 5 years) + fine ≥ ₹5 lakh | ✔ | ✖ | ✖ | Court of Session |
+| **Harbouring / concealing** | BNS‑111(5) | Life imprisonment (or ≥ 3 years) + fine ≥ ₹5 lakh | ✔ | ✖ | ✖ | Court of Session |
+| **Possession of proceeds** | BNS‑111(6) | Life imprisonment (or ≥ 3 years) + fine ≥ ₹2 lakh | ✔ | ✖ | ✖ | Court of Session |
+| **Unaccounted property by syndicate member** | BNS‑111(7) | Life imprisonment (or 3–10 years) + fine ≥ ₹1 lakh | ✔ | ✖ | ✖ | Court of Session |
+
+---
+
+### 📝 Recommended Legal Actions  
+
+1. **If you are a victim or witness**  
+   - **File an FIR** at the nearest police station.  
+   - Provide all evidence (photos, videos, documents, witness statements).  
+   - Request the police to register the case under **Section 111** (organised crime).  
+   - Ask for a **protective order** if you fear retaliation.
+
+2. **If you suspect someone is involved**  
+   - **Do not confront them**; instead, gather evidence discreetly.  
+   - Report to the police with a clear statement of the suspected activities.  
+   - If you are a **member of a syndicate** or have **concealed a criminal**, you are already liable under Section 111(4) or (5). Seek legal counsel immediately.
+
+3. **If you possess property that may be proceeds of crime**  
+   - **Do not use or transfer** the property.  
+   - Contact a lawyer to discuss **seizure** and **protection** of your assets.  
+   - If you are a syndicate member with unaccounted property, you face penalties under Section 111(7).
+
+4. **If you are accused**  
+   - **Hire a criminal lawyer** experienced in BNS cases.  
+   - Do **not** discuss the case with anyone other than your lawyer.  
+   - Prepare a **detailed timeline** of your activities and any evidence that proves your innocence or lack of involvement.
+
+5. **General precautions**  
+   - Keep all **financial records** transparent and well‑documented.  
+   - Avoid **associating** with known criminal groups.  
+   - If you are a business owner, conduct **due diligence** on partners and suppliers to avoid inadvertent links to organised crime.
+
+---
+
+**Bottom line:** Section 111 of the BNS is a powerful tool against organised crime. It imposes severe penalties for the main offenders, their helpers, members, and even those who hide or profit from such crimes. If you find yourself entangled—whether as a victim, witness, or suspect—act promptly, seek professional legal help, and follow the steps above to protect your rights and interests.","organised crime
+continuing unlawful activity
+crime syndicate",0.4177215189873418,1.0,0.9999999999
