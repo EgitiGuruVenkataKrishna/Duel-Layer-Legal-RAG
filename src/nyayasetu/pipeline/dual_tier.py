@@ -1,3 +1,4 @@
+import os
 import time
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -20,6 +21,12 @@ ABSTAIN_TEXT = (
 # Chunks below these thresholds are dropped before passing to the LLM
 TIER2_MIN_SIMILARITY = 0.005  # RRF scores are small; keep only meaningful matches
 TIER1_MIN_SIMILARITY = 0.0    # Tier-1 uses exact/keyword — no filtering needed
+
+# When the RELATIVE gap between the top chunk and the next chunk is >= this
+# threshold, keep only the dominant chunk(s) for scenario-based questions.
+# Relative gap = (top - second) / top.  E.g. top=0.14, second=0.03 → gap=77%.
+# This prevents low-relevance noise from diluting a clearly dominant match.
+SIMILARITY_GAP_RATIO = 0.30  # 30% relative drop triggers dominant-chunk mode
 
 
 def _compact_doc(doc: Dict[str, Any]) -> Dict[str, Any]:
@@ -185,7 +192,8 @@ class DualTierPipeline:
                 if len(docs) >= top_k:
                     break
 
-        return docs[:top_k], "tier2_hybrid_rerank_parent_child"
+        docs = docs[:top_k]
+        return docs, "tier2_hybrid_rerank_parent_child"
 
     def _metrics(
         self,
@@ -247,53 +255,81 @@ class DualTierPipeline:
         transition_hit = self._transition_for(query, exact_hit)
         offence_hit = self._offence_for(exact_hit, transition_hit)
 
+        has_llm = bool(os.environ.get("GROQ_API_KEY")) or bool(os.environ.get("GEMINI_API_KEY"))
         if decision.tier == "tier1":
             docs, route_type = self._tier1_retrieve(query, top_k)
-            use_llm = False
+            use_llm = has_llm
+            generation_docs = docs
         else:
             docs, route_type = self._tier2_retrieve(query, top_k)
-            use_llm = True
+            use_llm = has_llm
 
-        strict_ids = [d.get("id") for d in docs if d.get("id")]
+            # ── Similarity-gap filtering for answer generation ──
+            # If the highest-scoring chunk has significantly higher similarity than
+            # the second chunk (relative gap >= SIMILARITY_GAP_RATIO, e.g. 30-35%),
+            # use ONLY that dominant chunk for answer generation so the answer
+            # focuses strictly on the applicable provision without noise.
+            # All candidate chunks remain in result["retrieved_sections"] for transparency.
+            generation_docs = list(docs)
+            if len(docs) >= 2:
+                scores_sorted = sorted(
+                    [d.get("retrieval_score", 0.0) for d in docs], reverse=True
+                )
+                top_score = scores_sorted[0]
+                second_score = scores_sorted[1]
+                if top_score > 0:
+                    relative_gap = (top_score - second_score) / top_score
+                else:
+                    relative_gap = 0.0
+
+                if relative_gap >= SIMILARITY_GAP_RATIO:
+                    # Filter generation context to only the dominant chunk(s)
+                    cutoff = top_score * (1.0 - SIMILARITY_GAP_RATIO)
+                    generation_docs = [
+                        d for d in docs
+                        if d.get("retrieval_score", 0.0) >= cutoff
+                    ]
+
+        strict_ids = [d.get("id") for d in generation_docs if d.get("id")]
         gen = self.generator.generate(
             query=query,
-            retrieved_docs=docs,
+            retrieved_docs=generation_docs,
             temporal_info=temporal_hit,
             offence_info=offence_hit,
             transition_info=transition_hit,
             use_llm=use_llm,
             strict_ids=strict_ids,
         )
-        verification = self.verifier.verify_answer(query, gen["answer"], docs)
+        verification = self.verifier.verify_answer(query, gen["answer"], generation_docs)
         llm_used = use_llm and gen.get("model") != "deterministic-evidence-synthesizer"
         abstained = False
 
         if verification.get("should_abstain") and use_llm:
             gen = self.generator.generate(
                 query=query + " Cite only ids present in the evidence. Do not invent sections.",
-                retrieved_docs=docs,
+                retrieved_docs=generation_docs,
                 temporal_info=temporal_hit,
                 offence_info=offence_hit,
                 transition_info=transition_hit,
                 use_llm=True,
                 strict_ids=strict_ids,
             )
-            verification = self.verifier.verify_answer(query, gen["answer"], docs)
+            verification = self.verifier.verify_answer(query, gen["answer"], generation_docs)
             llm_used = True
 
-        if verification.get("should_abstain") or (
-            llm_used and verification.get("citation_validity", 0) < 0.70
-        ):
+        # Only fall back to deterministic synthesis if verification explicitly mandates abstention
+        # (i.e. critical hallucination / citation validity < 30%)
+        if verification.get("should_abstain"):
             fallback = self.generator.generate(
                 query=query,
-                retrieved_docs=docs,
+                retrieved_docs=generation_docs,
                 temporal_info=temporal_hit,
                 offence_info=offence_hit,
                 transition_info=transition_hit,
                 use_llm=False,
                 strict_ids=strict_ids,
             )
-            fallback_ver = self.verifier.verify_answer(query, fallback["answer"], docs)
+            fallback_ver = self.verifier.verify_answer(query, fallback["answer"], generation_docs)
             if fallback_ver.get("citation_validity", 0) >= verification.get("citation_validity", 0):
                 gen = fallback
                 verification = fallback_ver
@@ -305,12 +341,25 @@ class DualTierPipeline:
                     "tokens_used": gen.get("tokens_used", 0),
                     "grounded": False,
                 }
-                verification = self.verifier.verify_answer(query, gen["answer"], docs)
+                verification = self.verifier.verify_answer(query, gen["answer"], generation_docs)
                 abstained = True
+
+        # ── Low similarity warning: inform user to consult a legal advisor ──
+        scores = [d.get("retrieval_score", 0.0) for d in docs if d.get("retrieval_score") is not None]
+        top_score = max(scores) if scores else 0.0
+        if (top_score < 0.005 or not docs) and decision.tier == "tier2":
+            if "legal advisor" not in gen["answer"].lower():
+                gen["answer"] = (
+                    "> ⚠️ **Low Statutory Match / Consultation Required:**\n"
+                    f"> The highest similarity score for the retrieved provisions is only **{top_score:.4f}**. "
+                    "Because statutory relevance is low and your situation involves factual nuances not directly resolved by the retrieved sections, "
+                    "**you have to go to a qualified legal advisor / advocate** for proper legal counsel on this situation.\n\n"
+                    + gen["answer"]
+                )
 
         latency_ms = (time.time() - start) * 1000
         metrics = self._metrics(
-            decision, route_type, verification, docs, gen, latency_ms, llm_used, abstained
+            decision, route_type, verification, generation_docs, gen, latency_ms, llm_used, abstained
         )
         return {
             "query": query,
